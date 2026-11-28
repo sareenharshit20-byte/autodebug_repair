@@ -1,0 +1,8 @@
+target/
+logs/
+*.log
+hs_err_pid*
+replay_pid*
+data/*.mv.db
+data/*.trace.db
+data/*.lock.db
